@@ -1,0 +1,484 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:wght@400;500;600&display=swap');
+
+:root {
+  --gold: #e9c477;
+  --red: #8c2439;
+  --dark: #170b18;
+  --cream: #f3e4c5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at top, #462039, transparent 55%),
+    linear-gradient(135deg, #170b18, #100d1c 70%, #24101c);
+  color: var(--cream);
+  font-family: 'EB Garamond', serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.star {
+  position: absolute;
+  color: #f6d994;
+  animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+  from {
+    opacity: .2;
+    transform: scale(.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+header {
+  position: relative;
+  z-index: 2;
+  padding: 25px 12px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  border-bottom: 1px solid #c49b4a55;
+}
+
+.logo {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.house {
+  font-family: 'Cinzel', serif;
+  color: #e9c477;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+section {
+  min-height: 78vh;
+  padding: 75px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  animation: appear 1s ease;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hidden {
+  display: none;
+}
+
+.eyebrow {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  letter-spacing: 4px;
+  font-size: 11px;
+}
+
+h1 {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(32px, 8vw, 65px);
+  line-height: 1.35;
+}
+
+h1 span {
+  color: var(--gold);
+  text-shadow: 0 0 25px #d9a84a77;
+}
+
+h2 {
+  font-family: 'Cinzel', serif;
+  color: var(--gold);
+  font-size: 25px;
+}
+
+.description {
+  max-width: 450px;
+  font-size: 21px;
+  line-height: 1.7;
+  color: #e7d7ce;
+}
+
+.divider {
+  color: var(--gold);
+  letter-spacing: 6px;
+}
+
+.magic-button {
+  border: 1px solid var(--gold);
+  background: linear-gradient(135deg, #76223b, #43152f);
+  color: white;
+  padding: 17px 25px;
+  font-family: 'Cinzel', serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 0 25px #a94c6844;
+  transition: .3s;
+}
+
+.magic-button:active {
+  transform: scale(.94);
+}
+
+.magic-button:hover {
+  box-shadow: 0 0 35px #e9c47788;
+}
+
+.scroll-note {
+  color: #c8a9b9;
+  font-style: italic;
+}
+
+.envelope {
+  font-size: 75px;
+  filter: drop-shadow(0 0 20px #d8a85c);
+}
+
+.paper {
+  width: min(100%, 500px);
+  background:
+    linear-gradient(#f1dfb9eF, #e5cea0f5);
+  color: #432b24;
+  padding: 35px 25px;
+  border: 5px double #9b7747;
+  box-shadow: 0 0 35px #0008;
+  line-height: 1.8;
+  font-size: 20px;
+  text-align: left;
+}
+
+.paper h2 {
+  color: #76223b;
+  margin-bottom: 20px;
+}
+
+.paper p {
+  margin: 15px 0;
+}
+
+.signature {
+  text-align: right;
+  font-style: italic;
+}
+
+.lion {
+  font-size: 100px;
+  filter: drop-shadow(0 0 25px #d9a84a);
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+.gryffindor {
+  color: #dcae53;
+  text-shadow: 0 0 25px #a62c3e;
+}
+
+.qualities {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.qualities span {
+  border: 1px solid var(--gold);
+  padding: 10px;
+  color: var(--gold);
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+}
+
+.friendship-paper {
+  text-align: center;
+}
+
+.friendship-paper h2 {
+  margin-top: 25px;
+}
+
+.final-icon {
+  font-size: 85px;
+  animation: float 2s infinite;
+}
+
+.final-screen p {
+  max-width: 450px;
+  font-size: 22px;
+  line-height: 1.7;
+}
+
+.final-signature {
+  color: var(--gold);
+  font-style: italic;
+}
+
+footer {
+  position: relative;
+  z-index: 1;
+  padding: 25px 10px;
+  border-top: 1px solid #c49b4a44;
+  color: var(--gold);
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+@media(max-width: 480px) {
+  header {
+    flex-direction: column;
+  }
+
+  section {
+    padding: 60px 18px;
+  }
+
+  .paper {
+    padding: 25px 18px;
+  }
+}
+/* HOGWARTS CINEMATIC INTRO */
+
+.hogwarts-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 50% 40%, #39234f, transparent 45%),
+    linear-gradient(#080817, #170b18 65%, #050509);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  overflow: hidden;
+  color: #f5dfaa;
+}
+
+.castle-scene {
+  position: relative;
+  animation: castleFloat 4s ease-in-out infinite;
+}
+
+.castle-icon {
+  font-size: clamp(100px, 35vw, 190px);
+  filter: drop-shadow(0 0 25px #d6a84b);
+  animation: castleZoom 5s ease-in-out infinite alternate;
+}
+
+.castle-glow {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: #c49b4a;
+  filter: blur(90px);
+  opacity: 0.35;
+  border-radius: 50%;
+}
+
+.intro-small {
+  letter-spacing: 5px;
+  font-size: 11px;
+  color: #d6b76b;
+}
+
+.hogwarts-intro h1 {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(25px, 7vw, 42px);
+  letter-spacing: 3px;
+  text-shadow: 0 0 20px #d6a84b;
+}
+
+.intro-subtitle {
+  color: #d8c7e8;
+  font-style: italic;
+}
+
+.enter-button {
+  margin-top: 35px;
+  padding: 16px 25px;
+  background: transparent;
+  border: 1px solid #d6b76b;
+  color: #f5dfaa;
+  font-family: 'Cinzel', serif;
+  letter-spacing: 2px;
+  border-radius: 4px;
+  animation: buttonGlow 2s infinite alternate;
+}
+
+.intro-exit {
+  animation: introFade 1.2s forwards;
+  pointer-events: none;
+}
+
+@keyframes castleFloat {
+  50% { transform: translateY(-15px); }
+}
+
+@keyframes castleZoom {
+  from { transform: scale(0.95); }
+  to { transform: scale(1.08); }
+}
+
+@keyframes buttonGlow {
+  to { box-shadow: 0 0 25px #d6a84b; }
+}
+
+@keyframes introFade {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+/* FINAL MAGICAL REVELATION */
+
+.final-screen {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  background:
+    radial-gradient(circle at center, #30200d, transparent 55%),
+    linear-gradient(#050509, #100812);
+  padding: 60px 22px;
+  color: #f5dfaa;
+}
+
+.final-icon {
+  font-size: 55px;
+  color: #e8bd62;
+  animation: finalGlow 2s infinite alternate;
+}
+
+.final-eyebrow {
+  letter-spacing: 5px;
+  color: #d6b76b;
+  font-size: 11px;
+}
+
+.final-title {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(30px, 8vw, 48px);
+  line-height: 1.4;
+  color: #f5dfaa;
+  text-shadow: 0 0 20px #c99538;
+  animation: revealTitle 3s ease both;
+}
+
+.final-divider {
+  margin: 25px 0;
+  color: #d6b76b;
+}
+
+.final-message {
+  max-width: 550px;
+  margin: 25px auto;
+  line-height: 2;
+  color: #e5d8c3;
+  font-size: 16px;
+  animation: revealTitle 4s ease both;
+}
+
+.final-signature {
+  color: #d6b76b;
+  font-style: italic;
+  margin: 25px 0;
+}
+
+@keyframes finalGlow {
+  from { text-shadow: 0 0 5px #d6a84b; }
+  to { text-shadow: 0 0 30px #ffca66; }
+}
+
+@keyframes revealTitle {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.final-screen::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle, #e8bd6240 1px, transparent 2px);
+  background-size: 35px 35px;
+  animation: magicParticles 8s linear infinite;
+  opacity: 0.6;
+}
+
+.final-title {
+  position: relative;
+  z-index: 1;
+  animation: revealTitle 3s ease both;
+}
+
+.final-message,
+.final-eyebrow,
+.final-divider,
+.final-signature,
+.final-icon,
+.final-screen h2,
+.final-screen button {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes magicParticles {
+  from { background-position: 0 0; }
+  to { background-position: 100px 200px; }
+}

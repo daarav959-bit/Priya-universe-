@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+   <meta name="theme-color" content="#170b18">
+
+  <title>Priya's Magical World ✨</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- HOGWARTS CINEMATIC INTRO -->
+<section id="hogwartsIntro" class="hogwarts-intro">
+  <div class="intro-stars"></div>
+
+  <div class="castle-scene">
+    <div class="castle-glow"></div>
+    <div class="castle-icon">🏰</div>
+  </div>
+
+  <p class="intro-small">A MAGICAL WORLD AWAITS</p>
+
+  <h1>WELCOME TO HOGWARTS</h1>
+
+  <p class="intro-subtitle">
+    Where friendship becomes magic...
+  </p>
+
+  <button class="enter-button" onclick="enterMagicalWorld()">
+    ✦ ENTER THE MAGICAL WORLD ✦
+  </button>
+</section>
+<!-- THE AARAV CHALLENGE -->
+<section id="quizScreen" class="screen">
+  <div class="quiz-container">
+
+    <p class="quiz-label">HOGWARTS • FRIENDSHIP TRIAL</p>
+    <h1>THE AARAV CHALLENGE</h1>
+    <p class="quiz-subtitle">
+      How well do you know your best friend?
+    </p>
+
+    <div class="quiz-divider">✦ ✦ ✦</div>
+
+    <div id="quizStart">
+      <p class="quiz-intro">
+        Welcome, Priya. Your challenge is to prove how well
+        you know Aarav. Ten questions await you. Choose wisely!
+      </p>
+      <button class="quiz-button" onclick="startAaravQuiz()">
+        Begin the challenge
+      </button>
+    </div>
+
+    <div id="quizGame" style="display:none;">
+      <div class="quiz-progress-info">
+        <span id="quizCounter">Question 1 of 10</span>
+        <span id="quizScore">Score: 0</span>
+      </div>
+
+      <div class="quiz-progress">
+        <div id="quizProgressBar"></div>
+      </div>
+
+      <h2 id="quizQuestion"></h2>
+      <div id="quizOptions"></div>
+      <p id="quizFeedback"></p>
+
+      <button
+        id="quizNext"
+        class="quiz-button"
+        style="display:none;"
+        onclick="nextAaravQuestion()">
+        Next question
+      </button>
+    </div>
+
+    <div id="quizResult" style="display:none;">
+      <div class="quiz-divider">✦ 🦁 ✦</div>
+      <h2 id="quizResultTitle"></h2>
+      <p id="quizFinalScore"></p>
+      <p id="quizResultMessage"></p>
+      <button class="quiz-button" onclick="restartAaravQuiz()">
+        Try again
+      </button>
+     <button class="quiz-button quiz-secondary"
+  onclick="showScreen('home')">
+  Return to the magical world
+</button>
+    </div>
+
+  </div>
+</section>
+
+  <div class="stars" id="stars"></div>
+
+  <header>
+    <div class="logo">✦ PRIYA'S MAGICAL WORLD ✦</div>
+    <div class="house">🦁 GRYFFINDOR</div>
+  </header>
+
+  <main>
+
+    <!-- WELCOME SCREEN -->
+    <section class="hero hidden" id="home">
+
+      <p class="eyebrow">A MAGICAL FRIENDSHIP ADVENTURE</p>
+
+      <h1>
+        Welcome to<br>
+        <span>Priya's World</span>
+      </h1>
+
+      <div class="divider">✧ ───── ✧</div>
+
+      <p class="description">
+        Some friendships are ordinary.
+        Some are written in the stars.
+        Yours deserves a little magic.
+      </p>
+
+      <button class="magic-button" onclick="openLetter()">
+        OPEN YOUR LETTER ✉
+      </button>
+
+      <p class="scroll-note">
+        A little magic awaits you...
+      </p>
+
+    </section>
+
+    <!-- ACCEPTANCE LETTER -->
+    <section class="letter-section hidden" id="letter">
+
+      <div class="envelope">✉</div>
+
+      <p class="eyebrow">AN IMPORTANT MESSAGE</p>
+
+      <div class="paper">
+
+        <h2>Dear Priya,</h2>
+
+        <p>
+          We are delighted to welcome you to a world
+          where imagination has no limits and friendship
+          is the greatest magic of all.
+        </p>
+
+        <p>
+          Beyond the ordinary lies a special adventure
+          created just for you.
+        </p>
+
+        <p>
+          Your next chapter awaits...
+        </p>
+
+        <p class="signature">
+          With magical wishes,<br>
+          Your Best Friend ✨
+        </p>
+
+      </div>
+
+      <button class="magic-button" onclick="revealHouse()">
+        DISCOVER YOUR HOUSE 🪄
+      </button>
+
+    </section>
+
+    <!-- GRYFFINDOR REVEAL -->
+    <section class="house-section hidden" id="sorting">
+
+      <p class="eyebrow">THE SORTING CEREMONY</p>
+
+      <div class="lion">🦁</div>
+
+      <h2>Welcome to</h2>
+
+      <h1 class="gryffindor">GRYFFINDOR</h1>
+
+      <p class="description">
+        Where courage, loyalty and a brave heart
+        make someone truly special.
+      </p>
+
+      <div class="qualities">
+        <span>COURAGE</span>
+        <span>BRAVERY</span>
+        <span>LOYALTY</span>
+      </div>
+
+      <button class="magic-button"
+              onclick="openFriendship()">
+        ENTER THE FRIENDSHIP BOOK 📖
+      </button>
+
+    </section>
+
+    <!-- FRIENDSHIP MESSAGE -->
+    <section class="friendship hidden" id="friendship">
+
+      <p class="eyebrow">A STORY WRITTEN IN MAGIC</p>
+
+      <h1>Dear Priya 💗</h1>
+
+      <div class="paper friendship-paper">
+
+        <p>
+          In a world full of people, some people become
+          unforgettable.
+        </p>
+
+        <p>
+          You're one of those people.
+        </p>
+
+        <p>
+          Just like the most magical stories, friendship
+          is not about having a perfect journey.
+          It's about the memories, laughter, support
+          and little moments that make everything special.
+        </p>
+
+        <p>
+          May your life always be filled with courage,
+          happiness and beautiful adventures.
+        </p>
+
+        <h2>You're one of a kind, Priya! ✨</h2>
+
+      </div>
+
+      <button class="magic-button" onclick="finalMagic()">
+        ONE LAST SPELL ✨
+      </button>
+
+    </section>	      
+<!-- FINAL SURPRISE -->
+<section class="final-screen hidden" id="final">
+
+  <div class="final-stars"></div>
+
+  <div class="final-icon">✦</div>
+
+  <p class="final-eyebrow">THE FINAL REVELATION</p>
+
+  <h1 class="final-title">
+    I WAS THE MAGIC<br>
+    ALL ALONG.
+  </h1>
+
+  <div class="final-divider">✧ ━━━━━ ✧</div>
+
+  <p class="final-message">
+    Maybe you thought the magic was in Hogwarts,
+    in the spells, or in the stars above.
+    <br><br>
+    But the truth is...
+    <br><br>
+    Some magic is never meant to disappear.
+    No matter how many chapters life writes,
+    I'll carry this magic within me until my very last breath.
+    <br><br>
+    Because the greatest magic isn't something
+    you learn from a wand.
+    <br><br>
+    It's something you find in the people
+    who make life special.
+  </p>
+
+  <h2>THANK YOU FOR BEING YOU, PRIYA! ❤️</h2>
+
+  <p class="final-signature">
+    Made with friendship and a little magic.
+  </p>
+
+  <button class="magic-button"
+          onclick="location.reload()">
+    RELIVE THE MAGIC ↻
+  </button>
+
+</section>
+
+
+
+<script src="js/script.js"></script>
+</body>
+</html>
